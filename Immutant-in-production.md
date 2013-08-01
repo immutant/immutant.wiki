@@ -1,36 +1,7 @@
-This page is for people with Immutant deployments that would like to
-share their experiences with others.
+It inspires confidence in a project when early-adopters put it in production. If you're one of those brave souls, please list your project here so folks can know Immutant has stood up to some real world production use. Just a link and a short blurb, if you like.
 
-Here's a simple structure to use as a guide - feel free to adapt as needed.
+Here's an example - feel free to adapt as needed.
 
-## Name of Project
+### [Amazon](http://amazon.com)
 
-Description of project.
-
-### Why Immutant?
-
-Explain why you chose Immutant over other options.
-
-### Immutant Features Used
-
-Explain which Immutant features you use and how you use them.
-
-### Deployment Environment 
-
-Tell us about your deployment environment - OS, clustered or not,
-where it's hosted (ie some PaaS, a cloud, or internal datacenter),
-etc. Anything that may help others locate people with similar
-environments and share information.
-
-### Things You Wish You Had Known
-
-What did you figure out during the migration to Immutant that you wish
-you had known before?
-
-### Project Metrics 
-
-Basic information to give a sense of scale of the application and
-performance of Immutant - requests per seconds, number of users,
-messages processed per second, etc. Any advice on tuning parameters or
-hardware needed to achieve these metrics would be helpful as well.
-
+We're a pretty big retail site. We don't really use Immutant, but if we did, boy howdy, that'd be some recommendation, right?!
