@@ -6,7 +6,6 @@ Event Fabric is a web application that allows creating real time dashboards to v
 
 We use immutant for our backend, we mainly use the web, messaging and job namespaces, looking into using the cache namespace in the near future.
 
-Here's an example - feel free to adapt as needed.
 
 ### [Amazon](http://amazon.com)
 
