@@ -6,7 +6,8 @@ Event Fabric is a web application that allows creating real time dashboards to v
 
 We use immutant for our backend, we mainly use the web, cache, messaging and job namespaces.
 
+### [Sonacamp](https://sonacamp.com/)
 
-### [Amazon](http://amazon.com)
+Sonacamp is a web application that makes websites for music schools. 
 
-We're a pretty big retail site. We don't really use Immutant, but if we did, boy howdy, that'd be some recommendation, right?!
+We use immutant's web namespace.
